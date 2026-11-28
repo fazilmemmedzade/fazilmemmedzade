@@ -24,10 +24,11 @@ I'm building **STOKSY**, an ERP & POS management solution designed to simplify i
 ## 📬 Let's Connect
 
 - **Portfolio:** [fazilmemmedzade.github.io/portfolio](https://fazilmemmedzade.github.io/portfolio/)
-- **GitHub:** [github.com/fazilmemmedzade](https://github.com/fazilmemmedzade)
+- **GitHub:** [fazilmemmedzade](https://github.com/fazilmemmedzade)
 - **Instagram:** [@fazil_memmedzade](https://www.instagram.com/fazil_memmedzade/)
 - **Telegram:** [@fazil_memmedzade](https://t.me/fazil_memmedzade)
 - **Email:** [fazilmmmdzad48@gmail.com](mailto:fazilmmmdzad48@gmail.com)
+- **Orbiterm:** [Fazil416HK #9019](https://orbiterm.dev/u/Fazil416HK/9019)
 
 
 ---
