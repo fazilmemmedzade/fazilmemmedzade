@@ -47,6 +47,14 @@ I'm building **STOKSY**, an ERP & POS management solution designed to simplify i
   <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/rounded-in-photoretrica%20(6).png?raw=true" width="45" alt="Swagger" title="Swagger" />
   &nbsp;
   <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/scalarlogo.png?raw=true" width="45" alt="Scalar" title="Scalar" />
+  
+</p>
+
+##### Currently Learning
+
+<p align="left">
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CPP.svg?raw=true" width="40" alt="C#" title="C#" />
+  &nbsp;
 </p>
 
 **Technologies & Concepts**
@@ -113,13 +121,15 @@ I'm building **STOKSY**, an ERP & POS management solution designed to simplify i
 I also use AI tools to support development workflows, research, debugging, and code review.
 
 <p align="left">
-  <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/chatgpt-icon.png" width="45" alt="ChatGPT" title="ChatGPT" />
+  <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/chatgpt-icon.png" width="45" align="center" alt="ChatGPT" title="ChatGPT" />
   &nbsp;
-  <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/codex-icon.png" width="45" alt="Codex" title="Codex" />
+  <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/codex-icon.png" width="45" align="center" alt="Codex" title="Codex" />
   &nbsp;
-  <img src="https://pub-4271c874f759418fbdcd18b0e5cbe024.r2.dev/Gemini/gemini-logo.png" width="45" alt="Gemini" title="Gemini" />
+  <img src="https://pub-4271c874f759418fbdcd18b0e5cbe024.r2.dev/Gemini/gemini-logo.png" width="45" align="center" alt="Gemini" title="Gemini" />
   &nbsp;
-  <img src="https://files.raycast.com/8tewsa7j2w46l4ux51b6h2ln1ij0" width="45" alt="GitHub Copilot" title="GitHub Copilot" />
+  <img src="https://cdn.prod.website-files.com/66e2951bf4402c4e4472ef85/6a9a6b7b6dedb44f66e4d701_com.google.antigravity.png" width="54" align="center" alt="Agy" title="Agy" />
+  &nbsp;
+  <img src="https://files.raycast.com/8tewsa7j2w46l4ux51b6h2ln1ij0" width="45" align="center" alt="GitHub Copilot" title="GitHub Copilot" />
 </p>
 
 ---
