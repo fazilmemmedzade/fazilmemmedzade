@@ -1,4 +1,3 @@
-
 # Hi, I'm Fazil Məmmədzadə
 
 ### Full-Stack .NET Developer | Backend-Focused
@@ -23,13 +22,35 @@ I'm building **STOKSY**, an ERP & POS management solution designed to simplify i
 
 ## 📬 Let's Connect
 
-- **Portfolio:** [fazilmemmedzade.github.io/portfolio](https://fazilmemmedzade.github.io/portfolio/)
-- **GitHub:** [fazilmemmedzade](https://github.com/fazilmemmedzade)
-- **Instagram:** [@fazil_memmedzade](https://www.instagram.com/fazil_memmedzade/)
-- **Telegram:** [@fazil_memmedzade](https://t.me/fazil_memmedzade)
-- **Email:** [fazilmmmdzad48@gmail.com](mailto:fazilmmmdzad48@gmail.com)
-- **Orbiterm:** [Fazil #9019](https://orbiterm.dev/u/Fazil/9019)
-
+<p align="left">
+  <a href="https://fazilmemmedzade.github.io/portfolio/" target="_blank">
+    <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/portfolio.svg?raw=true" width="45" alt="Portfolio" title="Portfolio: fazilmemmedzade.github.io/portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://orbiterm.dev/u/Fazil/9019" target="_blank">
+    <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/orbiterm.svg?raw=true" width="45" alt="Orbiterm" title="Orbiterm: Fazil #9019" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/fazilmemmedzade" target="_blank">
+    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Github-Dark.svg?raw=true" width="45" alt="GitHub" title="GitHub: fazilmemmedzade" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/fazil_memmedzade/" target="_blank">
+    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Instagram.svg?raw=true" width="45" alt="Instagram" title="Instagram: @fazil_memmedzade" />
+  </a>
+  &nbsp;
+    <a href="https://t.me/fazil_memmedzade" target="_blank">
+    <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/telegram.svg?raw=true" width="45" alt="Telegram" title="Telegram: @fazil_memmedzade" />
+  </a>
+  &nbsp;
+  <a href="https://discord.com/users/fazil_memmedzade" target="_blank">
+    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Discord.svg?raw=true" width="45" alt="Discord" title="Discord: fazil_memmedzade" />
+  </a>
+  &nbsp;
+  <a href="mailto:fazilmmmdzad48@gmail.com">
+    <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Gmail-Dark.svg?raw=true" width="45" alt="Email" title="Email: fazilmmmdzad48@gmail.com" />
+  </a>
+</p>
 
 ---
 
@@ -47,13 +68,12 @@ I'm building **STOKSY**, an ERP & POS management solution designed to simplify i
   <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/rounded-in-photoretrica%20(6).png?raw=true" width="45" alt="Swagger" title="Swagger" />
   &nbsp;
   <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/scalarlogo.png?raw=true" width="45" alt="Scalar" title="Scalar" />
-  
 </p>
 
 ##### Currently Learning
 
 <p align="left">
-  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CPP.svg?raw=true" width="40" alt="C#" title="C#" />
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CPP.svg?raw=true" width="40" alt="C++" title="C++" />
   &nbsp;
 </p>
 
@@ -134,7 +154,6 @@ I also use AI tools to support development workflows, research, debugging, and c
 
 ---
 
-
 ## Projects
 
 A selection of my software development projects.
@@ -207,7 +226,6 @@ A meeting registration web application that allows participants to submit their 
 
 [Source Code](https://github.com/fazilmemmedzade/MeetingApp)
 
-
 ---
 
 ## Currently Exploring
@@ -219,9 +237,6 @@ My main focus is improving my knowledge and practical experience in:
 - Relational databases and data management
 - API development, authentication, and security
 - Building maintainable, real-world software systems
-
----
-
 
 ---
 
