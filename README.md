@@ -164,6 +164,8 @@ A selection of my software development projects.
 
 **Tech:** C#, ASP.NET Core, .NET 9, Entity Framework Core, SQL Server, WPF
 
+[stoksyerp.com](https://stoksyerp.com/)
+
 *Private commercial project — source code is not publicly available.*
 
 ---
