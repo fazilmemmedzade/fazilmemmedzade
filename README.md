@@ -11,16 +11,18 @@ I enjoy building structured, maintainable applications, solving technical proble
 Currently, I'm a high school student, developing real-world software projects alongside my education.
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/fazilmemmedzade/My-Files/main/STOKSY%20ERP%20%26%20POS%20Rozeti.png" alt="STOKSY ERP & POS — Founder & Lead Developer" width="370" />
+  <a href="https://stoksyerp.com/" target="_blank">
+    <img src="https://raw.githubusercontent.com/fazilmemmedzade/My-Files/main/STOKSY%20ERP%20%26%20POS%20Rozeti.png" alt="STOKSY ERP & POS — Founder & Lead Developer" width="370" />
+  </a>
 </p>
 
 ### Founder & Lead Developer of STOKSY
 
-I'm building **STOKSY**, an ERP & POS management solution designed to simplify inventory, sales, purchasing, finances, and reporting for businesses. I lead its development, with a focus on reliable backend architecture, database design, and practical business workflows.
+I created and lead **STOKSY**, a live multi-tenant Cloud & Offline LAN ERP and POS platform designed to simplify inventory, sales, purchasing, finances, HR, and reporting for businesses across 4 languages. My focus is on reliable backend architecture, security, database design, and practical business workflows.
 
-**Built with:** C# · ASP.NET Core · .NET 9 · SQL Server · Entity Framework Core · WPF
+**Built with:** C# · .NET 10 · ASP.NET Core · Entity Framework Core · SQL Server · WPF · Docker
 
-## 📬 Let's Connect
+## Let's Connect
 
 <p align="left">
   <a href="https://fazilmemmedzade.github.io/portfolio/" target="_blank">
@@ -39,7 +41,7 @@ I'm building **STOKSY**, an ERP & POS management solution designed to simplify i
     <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Instagram.svg?raw=true" width="45" alt="Instagram" title="Instagram: @fazil_memmedzade" />
   </a>
   &nbsp;
-    <a href="https://t.me/fazil_memmedzade" target="_blank">
+  <a href="https://t.me/fazil_memmedzade" target="_blank">
     <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/telegram.svg?raw=true" width="45" alt="Telegram" title="Telegram: @fazil_memmedzade" />
   </a>
   &nbsp;
@@ -70,18 +72,16 @@ I'm building **STOKSY**, an ERP & POS management solution designed to simplify i
   <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/rounded-in-photoretrica%20(6).png?raw=true" width="45" alt="Swagger" title="Swagger" />
   &nbsp;
   <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/scalarlogo.png?raw=true" width="45" alt="Scalar" title="Scalar" />
-  &nbsp;
-  
 </p>
 
 **Technologies & Concepts**
 
-- C# / .NET / ASP.NET Core
-- ASP.NET Core MVC & Web API
-- Entity Framework Core / LINQ
-- ADO.NET / Dapper
-- RESTful APIs / JWT Authentication
-- Database Design & Integration
+- C# / .NET 10 / ASP.NET Core (MVC & Web API)
+- Entity Framework Core / LINQ / ADO.NET / Dapper
+- WPF & Windows Forms Desktop Applications
+- RESTful APIs / JWT & TOTP 2FA Authentication
+- Multi-Tenant Architecture & Application Security
+- Relational Database Design & Integration
 
 ### Frontend Development
 
@@ -120,6 +120,10 @@ I'm building **STOKSY**, an ERP & POS management solution designed to simplify i
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Git.svg?raw=true" width="45" alt="Git" title="Git" />
   &nbsp;
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Docker.svg?raw=true" width="45" alt="Docker" title="Docker" />
+  &nbsp;
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Linux-Dark.svg?raw=true" width="45" alt="Linux" title="Linux" />
+  &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Windows-Dark.svg?raw=true" width="45" alt="Windows" title="Windows" />
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Vite-Dark.svg?raw=true" width="45" alt="Vite" title="Vite" />
@@ -157,9 +161,9 @@ A selection of my software development projects.
 
 ### STOKSY — ERP & POS Management System
 
-**Founder & Lead Developer** — Developing a business management system covering inventory, sales, purchasing, finances, analytics, and POS operations.
+**Founder & Lead Developer** — Production multi-tenant Cloud and Offline LAN business platform covering inventory, sales, purchasing, finances, debts, HR, analytics, and desktop POS operations in 4 languages.
 
-**Tech:** C#, ASP.NET Core, .NET 9, Entity Framework Core, SQL Server, WPF
+**Tech:** C#, .NET 10, ASP.NET Core, Entity Framework Core, SQL Server, WPF, Docker, Caddy
 
 [stoksyerp.com](https://stoksyerp.com/)
 
@@ -229,13 +233,13 @@ A meeting registration web application that allows participants to submit their 
 
 ## Currently Exploring
 
-My main focus is improving my knowledge and practical experience in:
+My main focus is strengthening my engineering depth in:
 
-- Backend architecture and application design
-- ASP.NET Core and the .NET ecosystem
-- Relational databases and data management
-- API development, authentication, and security
-- Building maintainable, real-world software systems
+- Multi-tenant SaaS architecture and backend system design
+- .NET 10, ASP.NET Core, and SQL Server performance
+- Application security (OWASP / ASVS, authentication, auditing)
+- Linux, Docker Compose, and production cloud operations
+- Algorithms and problem solving with C++
 
 ---
 
