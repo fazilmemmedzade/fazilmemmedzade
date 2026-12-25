@@ -61,6 +61,8 @@ I'm building **STOKSY**, an ERP & POS management solution designed to simplify i
 <p align="left">
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CS.svg?raw=true" width="45" alt="C#" title="C#" />
   &nbsp;
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CPP.svg?raw=true" width="45" alt="C++" title="C++" />
+  &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/DotNet.svg?raw=true" width="45" alt=".NET" title=".NET" />
   &nbsp;
   <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/rounded-in-photoretrica%20(7).png?raw=true" width="45" alt="JWT" title="JWT" />
@@ -68,13 +70,8 @@ I'm building **STOKSY**, an ERP & POS management solution designed to simplify i
   <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/rounded-in-photoretrica%20(6).png?raw=true" width="45" alt="Swagger" title="Swagger" />
   &nbsp;
   <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/scalarlogo.png?raw=true" width="45" alt="Scalar" title="Scalar" />
-</p>
-
-##### Currently Learning
-
-<p align="left">
-  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/CPP.svg?raw=true" width="40" alt="C++" title="C++" />
   &nbsp;
+  
 </p>
 
 **Technologies & Concepts**
