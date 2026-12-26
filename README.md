@@ -126,6 +126,8 @@ I created and lead **STOKSY**, a live multi-tenant Cloud & Offline LAN ERP and P
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Windows-Dark.svg?raw=true" width="45" alt="Windows" title="Windows" />
   &nbsp;
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Obsidian-Dark.svg" width="45" alt="Windows" title="Obsidian" />
+  &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Vite-Dark.svg?raw=true" width="45" alt="Vite" title="Vite" />
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Babel.svg?raw=true" width="45" alt="Babel" title="Babel" />
