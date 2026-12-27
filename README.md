@@ -79,9 +79,11 @@ I created and lead **STOKSY**, a live multi-tenant Cloud & Offline LAN ERP and P
 - C# / .NET 10 / ASP.NET Core (MVC & Web API)
 - Entity Framework Core / LINQ / ADO.NET / Dapper
 - WPF & Windows Forms Desktop Applications
-- RESTful APIs / JWT & TOTP 2FA Authentication
-- Multi-Tenant Architecture & Application Security
+- ML.NET (Machine Learning in .NET)
+- RESTful APIs / JWT & TOTP 2FA / mTLS Gateway
+- Multi-Tenant Architecture & OWASP / ASVS Security
 - Relational Database Design & Integration
+- Multi-Language Responsive UI (4-Lang i18n)
 
 ### Frontend Development
 
@@ -123,7 +125,13 @@ I created and lead **STOKSY**, a live multi-tenant Cloud & Offline LAN ERP and P
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Git.svg?raw=true" width="45" alt="Git" title="Git" />
   &nbsp;
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Github-Dark.svg?raw=true" width="45" alt="GitHub" title="GitHub" />
+  &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Docker.svg?raw=true" width="45" alt="Docker" title="Docker" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/caddy/1F88C0" width="45" alt="Caddy SSL" title="Caddy SSL" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/ovh/2B6CB0" width="45" alt="OVHcloud VPS" title="OVHcloud VPS" />
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Linux-Dark.svg?raw=true" width="45" alt="Linux" title="Linux" />
   &nbsp;
@@ -141,6 +149,8 @@ I created and lead **STOKSY**, a live multi-tenant Cloud & Offline LAN ERP and P
   &nbsp;
   <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/rounded-in-photoretrica%20(1).png?raw=true" width="45" alt="Canva" title="Canva" />
 </p>
+
+- **Infrastructure & Packaging:** Docker Compose · Caddy SSL · OVHcloud VPS · Ubuntu Linux · Inno Setup
 
 ### AI-Assisted Development Tools
 
