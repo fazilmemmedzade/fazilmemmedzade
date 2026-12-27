@@ -112,7 +112,7 @@ I created and lead **STOKSY**, a live multi-tenant Cloud & Offline LAN ERP and P
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/MongoDB.svg?raw=true" width="45" alt="MongoDB" title="MongoDB" />
 &nbsp;
-  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Supabase-Dark.svg" width="45" alt="Supabase" title="Supabase" />
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Supabase-Dark.svg?raw=true" width="45" alt="Supabase" title="Supabase" />
   
 </p>
 
@@ -129,15 +129,15 @@ I created and lead **STOKSY**, a live multi-tenant Cloud & Offline LAN ERP and P
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Docker.svg?raw=true" width="45" alt="Docker" title="Docker" />
   &nbsp;
-  <img src="https://cdn.simpleicons.org/caddy/1F88C0" width="45" alt="Caddy SSL" title="Caddy SSL" />
+  <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/caddy.svg?raw=true" width="45" alt="Caddy SSL" title="Caddy SSL" />
   &nbsp;
-  <img src="https://cdn.simpleicons.org/ovh/2B6CB0" width="45" alt="OVHcloud VPS" title="OVHcloud VPS" />
+  <img src="https://github.com/fazilmemmedzade/My-Files/blob/main/ovhcloud.svg?raw=true" width="45" alt="OVHcloud VPS" title="OVHcloud VPS" />
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Linux-Dark.svg?raw=true" width="45" alt="Linux" title="Linux" />
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Windows-Dark.svg?raw=true" width="45" alt="Windows" title="Windows" />
   &nbsp;
-  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Obsidian-Dark.svg" width="45" alt="Obsidian" title="Obsidian" />
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Obsidian-Dark.svg?raw=true" width="45" alt="Obsidian" title="Obsidian" />
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Vite-Dark.svg?raw=true" width="45" alt="Vite" title="Vite" />
   &nbsp;
