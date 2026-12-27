@@ -109,6 +109,9 @@ I created and lead **STOKSY**, a live multi-tenant Cloud & Offline LAN ERP and P
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/SQLite.svg?raw=true" width="45" alt="SQLite" title="SQLite" />
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/MongoDB.svg?raw=true" width="45" alt="MongoDB" title="MongoDB" />
+&nbsp;
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Supabase-Dark.svg" width="45" alt="Supabase" title="Supabase" />
+  
 </p>
 
 ### Development Tools & Environment
@@ -126,7 +129,7 @@ I created and lead **STOKSY**, a live multi-tenant Cloud & Offline LAN ERP and P
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Windows-Dark.svg?raw=true" width="45" alt="Windows" title="Windows" />
   &nbsp;
-  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Obsidian-Dark.svg" width="45" alt="Windows" title="Obsidian" />
+  <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Obsidian-Dark.svg" width="45" alt="Obsidian" title="Obsidian" />
   &nbsp;
   <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Vite-Dark.svg?raw=true" width="45" alt="Vite" title="Vite" />
   &nbsp;
