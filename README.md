@@ -183,6 +183,16 @@ An AI-powered developer assistant built with React 18 for programming questions,
 
 ---
 
+### Silicon Street
+
+A 2D top-down online computer store, diagnostics workshop, and business simulator. Features multi-step hardware testing and repairs (including fake BIOS GPU detection), custom PC building with 60+ parts, multiple branches, staff management, a night market with police raid risk, a neighborhood park, global chat, and a real-time leaderboard.
+
+**Tech:** TypeScript, Vite, HTML5 Canvas, Web Audio API, Supabase
+
+[Source Code](https://github.com/fazilmemmedzade/silicon-street) · [Live Demo](https://fazilmemmedzade.github.io/silicon-street/)
+
+---
+
 ### Flight Booking
 
 A flight reservation and management system built with ASP.NET Core MVC and .NET 8. Includes booking, passenger check-in, seat selection, an administration panel, AI assistance, and machine learning-based predictions.
